@@ -1,0 +1,7 @@
+{
+  "ollama.endpoint": "http://127.0.0.1:11434",
+  "ollama.inferenceTimeoutMinutes": 3,
+  "chat.disableAIFeatures": false,
+  "telemetry.telemetryLevel": "off",
+  "python.analysis.exclude": ["tmp", "outputs"]
+}

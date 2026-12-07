@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Hands On 8: preparar Ollama",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/practica/preparar.ps1"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Hands On 8: diagnostico local",
+      "type": "process",
+      "command": "python",
+      "args": ["${workspaceFolder}/practica/demo.py", "--diagnostico"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Hands On 8: demostrar suma con Qwen 3",
+      "type": "process",
+      "command": "python",
+      "args": ["${workspaceFolder}/practica/demo.py", "--verificar-suma"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Hands On 8: pruebas del cliente",
+      "type": "process",
+      "command": "python",
+      "args": ["-m", "unittest", "discover", "-v", "-s", "${workspaceFolder}/practica"],
+      "problemMatcher": [],
+      "group": "test"
+    }
+  ]
+}

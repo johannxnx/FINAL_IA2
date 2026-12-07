@@ -1,0 +1,6 @@
+# Ejercicio para el chat de VS Code. Es texto: no se importa ni se ejecuta.
+# Selecciona este contenido y pide:
+# "Detecta el error y propón la corrección mínima con tres casos de prueba."
+
+def suma(a, b):
+    return a - b

@@ -1,0 +1,37 @@
+PAGINA 1
+Hand On 8!
+Javier Gramajo-López MSc.
+Universidad de San Carlos de Guatemala
+Noviembre 2026.
+
+
+PAGINA 2
+Instalación de modelo de código abierto
+• A continuación se presenta el proceso detallado paso a paso para 
+instalar y conectar los modelos de inteligencia artificial de código 
+abierto (como el GPTOSS 20B) para su uso gratuito y local.
+
+PAGINA 3
+Este proceso se divide en dos fases: la instalación 
+local del ejecutor y el modelo, y la conexión 
+posterior con Visual Studio Code:
+Fase 1: Instalación Local y Ejecución del Modelo
+1. Instalar Ollama: Instale Ollama, la herramienta que permite ejecutar modelos de código abierto en su ordenador. Esta 
+aplicación está disponible para los sistemas operativos Windows, Linux y Macos.
+2. Abrir la Aplicación: Una vez instalada, al abrir Ollama, aparecerá un icono en la barra de tareas.
+3. Acceder a la Interfaz de Usuario (UI): Utilice el icono de la barra de tareas para abrir la UI (interfaz de usuario) de la 
+aplicación.
+4. Seleccionar el Modelo: Elija el modelo que desee utilizar; la fuente menciona específicamente el modelo GPTOSS 20B.
+5. Descargar y Ejecutar: La primera vez que seleccione un modelo, este se descargará. Posteriormente, el modelo 
+responderá y funcionará en local y gratis, actuando como su propio CH GPT privado.
+Fase 2: Conexión con Visual Studio Code (VS Code)
+1. Abrir Ghacopilot: Para conectar el modelo a Visual Studio Code, abra Ghacopilot.
+2. Gestionar Modelos: Navegue hasta la opción "Manage Models".
+3. Seleccionar Ollama: Dentro de la gestión de modelos, elija Ollama.
+4. Seleccionar el Modelo Específico: Seleccione el modelo deseado, como el GPTOSS.
+5. Utilización Gratuita: Una vez seleccionado, ya podrá elegir y utilizar el modelo dentro de VS Code totalmente gratis sin 
+pagar ninguna suscripción.
+
+PAGINA 4
+Video
+• https://youtube.com/shorts/XtbtuytXtWk?si=mKZiQDiSXfoJXTOH

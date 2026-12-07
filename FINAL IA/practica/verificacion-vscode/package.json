@@ -1,0 +1,10 @@
+{
+  "name": "hands-on-8-verificacion",
+  "displayName": "Hands On 8: verificacion local",
+  "version": "1.0.0",
+  "publisher": "hands-on-8",
+  "private": true,
+  "engines": {"vscode": "^1.127.0"},
+  "main": "./extension.cjs",
+  "activationEvents": []
+}

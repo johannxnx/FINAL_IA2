@@ -1,0 +1,79 @@
+PAGINA 1
+I. Arquitectura de Inferencia y Ejecución Local 
+1. ¿Qué diferencias estructurales existen entre la ejecución de inferencia en 
+la nube y el procesamiento local mediante herramientas como Ollama? 
+2. ¿Cómo afecta la asignación de memoria (RAM/VRAM) y el uso de 
+CPU/GPU al ejecutar un modelo localmente en lugar de consumir un 
+endpoint en la nube? 
+3. ¿De qué manera la descarga previa del archivo del modelo (p. ej., 
+GPTOSS 20B) influye en la latencia de las consultas posteriores frente a 
+una API REST? 
+4. ¿Por qué la primera ejecución requiere la descarga completa del 
+modelo antes de poder interactuar con la interfaz local? 
+5. ¿Qué limitaciones técnicas impone el hardware del ordenador personal 
+en el tamaño de contexto y velocidad de generación del modelo local? 
+6. ¿Cómo cambia el flujo de datos cuando la interfaz del modelo responde 
+de forma autónoma sin enviar peticiones al exterior? 
+II. Entorno y Compatibilidad de Plataforma (Ollama) 
+1. ¿Cómo abstrae Ollama la gestión de hardware subyacente para 
+funcionar de manera transparente en Windows, Linux y MacOS? 
+2. ¿Qué ventajas operativas representa disponer de un proceso en segundo 
+plano (barra de tareas) con UI integrada para la gestión de modelos? 
+3. ¿Qué impacto tiene la simplicidad de selección de modelos dentro de la 
+UI de Ollama en la usabilidad para desarrolladores? 
+4. ¿De qué forma la arquitectura de Ollama facilita la alternancia entre 
+diferentes modelos de código abierto sin reconfigurar el sistema? 
+5. ¿Qué diferencias de rendimiento o gestión de procesos pueden surgir al 
+ejecutar Ollama en un entorno UNIX (Linux/MacOS) frente a Windows? 
+III. Modelos de Código Abierto y Parámetros (GPTOSS 20B) 
+1. ¿Qué relevancia estratégica tiene el lanzamiento de modelos de código 
+abierto por parte de OpenAI para la comunidad académica y de 
+desarrollo? 
+2. ¿Qué compensaciones (trade-offs) existen entre el tamaño de un modelo 
+como GPTOSS 20B y su precisión en tareas de generación de código? 
+3. ¿En qué medida el comportamiento del modelo local iguala la 
+experiencia de interacción de un servicio como ChatGPT? 
+4. ¿Por qué la disponibilidad del código y pesos de los modelos abiertos 
+permite una mayor audibilidad que las soluciones propietarias? 
+5. ¿Qué criterios de selección de modelo en Ollama debería aplicar un 
+ingeniero según las capacidades de su equipo informático? 
+
+PAGINA 2
+IV. Integración en IDEs (Visual Studio Code y GitHub Copilot) 
+1. ¿Cómo se realiza técnicamente el desacoplamiento de GitHub Copilot 
+para redirigir sus peticiones hacia el servidor local de Ollama? 
+2. ¿Qué ventajas representa la opción Manage Models en Ghacopilot para 
+personalizar el motor de inteligencia artificial utilizado? 
+3. ¿De qué manera influye la integración directa en el editor de código en 
+la productividad del desarrollador frente a usar un chat externo? 
+4. ¿Qué protocolos de comunicación (ej. API compatible con OpenAI) 
+permiten que VS Code reconozca la instancia de Ollama como un 
+proveedor de modelos? 
+5. ¿Qué posibles cuellos de botella de rendimiento pueden ocurrir al 
+compilar código y ejecutar inferencia local en VS Code 
+simultáneamente? 
+V. Privacidad, Economía y Gobernanza de Datos 
+1. ¿Cómo altera la ejecución local sin pago de suscripción el modelo 
+económico tradicional del desarrollo asistido por IA? 
+2. ¿Qué garantías de confidencialidad y privacidad de código ofrece el 
+procesamiento local frente a los términos de uso de APIs comerciales? 
+3. ¿Por qué el acceso gratuito y local a modelos avanzados promueve la 
+equidad en el aprendizaje de ingeniería de IA? 
+4. ¿Qué riesgos de seguridad o gobernanza deben considerarse al integrar 
+herramientas de código abierto en flujos de trabajo de desarrollo? 
+5. ¿Hasta qué punto la eliminación de la dependencia de servidores 
+externos aumenta la resiliencia y continuidad operativa del 
+desarrollador? 
+VI. Evaluación de Calidad y Proyección Futura 
+1. ¿Qué metodología o batería de pruebas utilizarías para comparar la 
+precisión de código entre el modelo local GPTOSS 20B y los modelos en la 
+nube? 
+2. ¿Cómo afecta la velocidad de respuesta local al ciclo de 
+retroalimentación (feedback loop) durante la refactorización de 
+programas? 
+3. ¿Qué impacto energético y computacional genera el uso intensivo de 
+inferencia local en dispositivos portátiles? 
+4. ¿De qué manera esta arquitectura local prepara el terreno para la 
+implementación de agentes de IA autónomos que operen sobre el 
+entorno local? 
+ 

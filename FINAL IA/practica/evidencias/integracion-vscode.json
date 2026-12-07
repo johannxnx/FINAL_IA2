@@ -1,0 +1,40 @@
+{
+  "fecha_utc": "2026-11-18T04:58:30.811Z",
+  "metodo": "VS Code Extension Host -> vscode.lm -> extension oficial Ollama -> modelo local",
+  "vscode_version": "1.145.3",
+  "servidor": "http://127.0.0.1:11434",
+  "modelo_solicitado": "qwen3:4b-instruct",
+  "vendor_solicitado": "ollama-models",
+  "prompt": "Responde exactamente LOCAL_OK",
+  "estado": "correcto",
+  "extension_id": "Ollama.ollama",
+  "extension_version": "0.0.14",
+  "extension_activa": true,
+  "modelos_descubiertos": [
+    {
+      "id": "qwen3:4b-instruct",
+      "name": "qwen3:4b-instruct",
+      "vendor": "ollama-models",
+      "family": "qwen3",
+      "maxInputTokens": 258048
+    },
+    {
+      "id": "qwen3:4b",
+      "name": "qwen3:4b",
+      "vendor": "ollama-models",
+      "family": "qwen3",
+      "maxInputTokens": 258048
+    },
+    {
+      "id": "qwen3:4b-instruct",
+      "name": "qwen3:4b-instruct",
+      "vendor": "ollama-models",
+      "family": "qwen3",
+      "maxInputTokens": 258048
+    }
+  ],
+  "modelo_seleccionado": "qwen3:4b-instruct",
+  "vendor_seleccionado": "ollama-models",
+  "respuesta": "LOCAL_OK",
+  "duracion_segundos": 12.597
+}
